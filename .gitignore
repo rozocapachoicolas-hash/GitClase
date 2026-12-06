@@ -1,0 +1,26 @@
+# Archivos compilados de Java
+*.class
+
+# Carpetas de compilación
+bin/
+out/
+build/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Configuración de Visual Studio Code
+.vscode/
+
+# Configuración de otros IDE
+.idea/
+*.iml/
+.project
+.classpath
+.settings/
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
